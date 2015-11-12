@@ -35,9 +35,14 @@ Example command line (this is what I used for the meter in the video.):
 The -i and -o options are useful together with e.g. **netcat** or **socat**, to have the meter LEDs on a RPi different than the one that's running the audio.
 
 The LEDs can be connected directly to GPIO pins (with the appropriate resistor of course), one LED per GPIO pin, or you can use 74x595 shift registers to drive more LEDs than you have free GPIO pins.
-Connecting LEDs directly to GPIO pins is easy, but requires many GPIO pins. Shift registers, on the other hand, use only three GPIO pins for up to 64 LEDs, but is more complex to wire up.
+Connecting LEDs directly to GPIO pins is easy, but requires many GPIO pins. Shift registers, on the other hand, use only three GPIO pins for up to 32 LEDs, but is more complex to wire up.
 
 ## Connecting the LEDs.
+The LEDs are connected to consecutively numbered GPIO pins, using the [WiringPi numbering scheme](http://wiringpi.com/pins/).
+Thus, you only give the first (lowest numbered) GPIO pin you want to use.
+If using shift registers, the lowest numbered GPIO pin (data) is connected to DS, the next (clock) to SHCP and the third (latch) to STCP.
+The default first pin is WiringPi GPIO0 - BCM GPIO 17 - physical pin 11.
+
 A couple of different ways to connect the LEDs.  
 
 One LED per GPIO pin.
