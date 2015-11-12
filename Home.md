@@ -45,7 +45,7 @@ One LED per GPIO pin, with transistor. For more power hungry LEDs.
 ![Schematic for the above.](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_schem.png)
 
 16 LEDs using two shift registers.
-![16 LEDs using two shift registers](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_bb_www.png)
+![16 LEDs using two shift registers](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_shiftreg_bb_www.png)
 
 ![Schematic for the above.](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_shiftreg_schem.png)
 
