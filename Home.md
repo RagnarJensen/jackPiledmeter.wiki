@@ -11,20 +11,20 @@ jackPiledmeter uses the [WiringPi](http://wiringpi.com/) library to control the 
 ## Usage
 The program has some options to control its behavior:
 
-`sudo jackPiledmeter [ -1 first_led ] [ -5 ] [ -c decay_speed ] [ -d ] [ -f freqency ] [ -i ] [ -n number_of_leds ] [ -o ] [ -p ] [ -r ref_level ] [ -s ] [ <port>, ... ]`
+`sudo jackPiledmeter [ -1 first_led ] [ -5 ] [ -c decay_speed ] [ -d ] [ -f freqency ] [ -i ] [ -n number_of_leds ] [ -o ] [ -p ] [ -r ref_level ] [ -s ] [ <port>, ... ]
 
-       `-1      GPIO pin where the first LED (or shift register data pin) is connected, using wiringPi numbering scheme [0]`
-       `-5      use 74XX595 shift register(s) instead of discrete GPIO pins`
-       `-c      decay speed (0 to disable) [4]`
-       `-d      detach from the terminal and become a daemon`
-       `-f      how often to update the meter per second [40]`
-       `-i      read db values from standard input, not from a Jack server`
-       `-o      send db values to standard output, not to the LEDs`
-       `-n      number of connected LEDs [8]`
-       `-p      peak hold`
-       `-r      reference signal level for 0dB on the meter`
-       `-s      single light, only one wandering light instead of a growing/shrinking bar of lights`
-       `<port>  the JACK port(s) to monitor (multiple ports are mixed)`
+       -1      GPIO pin where the first LED (or shift register data pin) is connected, using wiringPi numbering scheme [0]
+       -5      use 74XX595 shift register(s) instead of discrete GPIO pins
+       -c      decay speed (0 to disable) [4]
+       -d      detach from the terminal and become a daemon
+       -f      how often to update the meter per second [40]
+       -i      read db values from standard input, not from a Jack server
+       -o      send db values to standard output, not to the LEDs
+       -n      number of connected LEDs [8]
+       -p      peak hold
+       -r      reference signal level for 0dB on the meter
+       -s      single light, only one wandering light instead of a growing/shrinking bar of lights
+       <port>  the JACK port(s) to monitor (multiple ports are mixed)`
 
 Example command line (this is what I used for the meter in the video)  
 
