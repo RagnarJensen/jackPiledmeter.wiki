@@ -1,6 +1,6 @@
 # Welcome to jackPiledmeter!
 ## What is it?
-A simple LED bar-graph style meter, to show audio signal levels from a [JACK](http://www.jackaudio.org/) server.
+A simple LED bar-graph style meter, to show audio signal levels from a [JACK](http://www.jackaudio.org/) server running on a Raspberry Pi.
 See it in action [on YouTube](https://www.youtube.com/watch?v=dGw0yeE154A)
 
 ## How does it work?
