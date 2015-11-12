@@ -10,39 +10,43 @@ jackPiledmeter uses the [WiringPi](http://wiringpi.com/) library to control the 
 
 ## Usage
 The program has some options to control its behavior:
-`
-sudo jackPiledmeter [ -1 first_led ] [ -5 ] [ -c decay_speed ] [ -d ] [ -f freqency ] [ -i ] [ -n number_of_leds ] [ -o ] [ -p ] [ -r ref_level ] [ -s ] [ <port>, ... ]
 
-       -1      GPIO pin where the first LED (or shift register data pin) is connected, using wiringPi numbering scheme [0]
-       -5      use 74XX595 shift register(s) instead of discrete GPIO pins
-       -c      decay speed (0 to disable) [4]
-       -d      detach from the terminal and become a daemon
-       -f      how often to update the meter per second [40]
-       -i      read db values from standard input, not from a Jack server
-       -o      send db values to standard output, not to the LEDs
-       -n      number of connected LEDs [8]
-       -p      peak hold
-       -r      reference signal level for 0dB on the meter
-       -s      single light, only one wandering light instead of a growing/shrinking bar of lights
-       <port>  the JACK port(s) to monitor (multiple ports are mixed)`
+`sudo jackPiledmeter [ -1 first_led ] [ -5 ] [ -c decay_speed ] [ -d ] [ -f freqency ] [ -i ] [ -n number_of_leds ] [ -o ] [ -p ] [ -r ref_level ] [ -s ] [ <port>, ... ]`
+
+       `-1      GPIO pin where the first LED (or shift register data pin) is connected, using wiringPi numbering scheme [0]`
+       `-5      use 74XX595 shift register(s) instead of discrete GPIO pins`
+       `-c      decay speed (0 to disable) [4]`
+       `-d      detach from the terminal and become a daemon`
+       `-f      how often to update the meter per second [40]`
+       `-i      read db values from standard input, not from a Jack server`
+       `-o      send db values to standard output, not to the LEDs`
+       `-n      number of connected LEDs [8]`
+       `-p      peak hold`
+       `-r      reference signal level for 0dB on the meter`
+       `-s      single light, only one wandering light instead of a growing/shrinking bar of lights`
+       `<port>  the JACK port(s) to monitor (multiple ports are mixed)`
+
 The -i and -o options are useful together with e.g. **netcat** or **socat**, to have the meter LEDs on a RPi different than the one that's running the audio.
 
 The LEDs can be connected directly to GPIO pins (with the appropriate resistor of course), one LED per GPIO pin, or you can use 74595 shift registers to drive more LEDs than you have free GPIO pins.
-Connecting LEDs directly to GPIO pins is easy, but requires many GPIO pins.  
-Shift registers, on the other hand, uses only three GPIO pins for up to 64 LEDs, but is more complex to wire up.
+Connecting LEDs directly to GPIO pins is easy, but requires many GPIO pins. Shift registers, on the other hand, use only three GPIO pins for up to 64 LEDs, but is more complex to wire up.
 
 ## Connecting the LEDs.
-A couple of different ways to connect the LEDs.
+A couple of different ways to connect the LEDs.  
+
 One LED per GPIO pin.
-![One LED per GPIO pin.](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_simple_bb_www.png)
+![One LED per GPIO pin.](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_simple_bb_www.png)  
+
 ![Schematic for the above.](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_simple_schem.png)
 
 One LED per GPIO pin with transistor, for more power hungry LEDs.
 ![One LED per GPIO pin with transistor.](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_bb_www.png)
+
 ![Schematic for the above.](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_schem.png)
 
 16 LEDs using two shift registers.
 ![16 LEDs using two shift registers](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_bb_www.png)
+
 ![Schematic for the above.](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_shiftreg_schem.png)
 
 
