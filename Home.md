@@ -32,7 +32,7 @@ Example command line (this is what I used for the meter in the video.):
 
 `sudo jackPiledmeter -5 -n 16 -d -p system:capture_1 > /dev/null 2>&1`
 
-The -i and -o options are useful together with e.g. **netcat** or **socat**, to have the meter LEDs on a RPi different than the one that's running the audio.
+The -i and -o options are useful together with e.g. **netcat** or **socat**, to have the meter LEDs on an RPi different than the one that's running the audio.
 
 The LEDs can be connected directly to GPIO pins (with the appropriate resistor of course), one LED per GPIO pin, or you can use 74x595 shift registers to drive more LEDs than you have free GPIO pins.
 Connecting LEDs directly to GPIO pins is easy, but requires many GPIO pins. Shift registers, on the other hand, use only three GPIO pins for up to 32 LEDs, but is more complex to wire up.
