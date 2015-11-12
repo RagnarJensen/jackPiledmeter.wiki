@@ -11,9 +11,9 @@ jackPiledmeter uses the [WiringPi](http://wiringpi.com/) library to control the 
 ## Usage
 The program has some options to control its behavior:
 
-`sudo jackPiledmeter [ -1 first_led ] [ -5 ] [ -c decay_speed ] [ -d ] [ -f freqency ] [ -i ] [ -n number_of_leds ] [ -o ] [ -p ] [ -r ref_level ] [ -s ] [ <port>, ... ]`
+`sudo jackPiledmeter [ -1 first_led ] [ -5 ] [ -c decay_speed ] [ -d ] [ -f freqency ] [ -i ] [ -n number_of_leds ] [ -o ] [ -p ] [ -r ref_level ] [ -s ] [ <port>, ... ]
 
-`
+
 
        -1      GPIO pin where the first LED (or shift register data pin) is connected, using wiringPi numbering scheme [0]
        -5      use 74XX595 shift register(s) instead of discrete GPIO pins
