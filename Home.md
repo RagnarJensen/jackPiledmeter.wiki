@@ -39,7 +39,7 @@ One LED per GPIO pin.
 
 ![Schematic for the above.](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_simple_schem.png)
 
-One LED per GPIO pin with transistor, for more power hungry LEDs.
+One LED per GPIO pin, with transistor. For more power hungry LEDs.
 ![One LED per GPIO pin with transistor.](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_bb_www.png)
 
 ![Schematic for the above.](http://www.jensenjensen.com/img/PiLEDs/jackPiledmeter_schem.png)
