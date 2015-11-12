@@ -28,9 +28,9 @@ sudo jackPiledmeter [ -1 first_led ] [ -5 ] [ -c decay_speed ] [ -d ] [ -f freqe
        -s      single light, only one wandering light instead of a growing/shrinking bar of lights
        <port>  the JACK port(s) to monitor (multiple ports are mixed)`
 
-Example command line (this is what I used for the meter in the video)  
+Example command line (this is what I used for the meter in the video.):  
 
-`jackPiledmeter -5 -n 16 -d -p system:capture_1 > /dev/null 2>&1`
+`sudo jackPiledmeter -5 -n 16 -d -p system:capture_1 > /dev/null 2>&1`
 
 The -i and -o options are useful together with e.g. **netcat** or **socat**, to have the meter LEDs on a RPi different than the one that's running the audio.
 
@@ -59,6 +59,7 @@ One LED per GPIO pin, with transistor. For more power hungry LEDs.
 
 
 
+-- Finis
 
 
 
