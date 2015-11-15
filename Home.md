@@ -11,7 +11,7 @@ jackPiledmeter uses the [WiringPi](http://wiringpi.com/) library to control the 
 ## Usage
 The program has some options to control its behavior:
 
-sudo jackPiledmeter [ -1 first_led ] [ -5 ] [ -c decay_speed ] [ -d ] [ -f freqency ] [ -i ] [ -n number_of_leds ] [ -o ] [ -p ] [ -r ref_level ] [ -s ] [ <port>, ... ]
+jackPiledmeter [ -1 first_led ] [ -5 ] [ -c decay_speed ] [ -d ] [ -f freqency ] [ -i ] [ -n number_of_leds ] [ -o ] [ -p ] [ -r ref_level ] [ -s ] [ <port>, ... ]
 
 
 
@@ -30,7 +30,7 @@ sudo jackPiledmeter [ -1 first_led ] [ -5 ] [ -c decay_speed ] [ -d ] [ -f freqe
 
 Example command line (this is what I used for the meter in the video.):  
 
-`sudo jackPiledmeter -5 -n 16 -d -p system:capture_1 > /dev/null 2>&1`
+`sudo jackPiledmeter -5 -n 16 -d -p system:capture_1 > `
 
 The -i and -o options are useful together with e.g. **netcat** or **socat**, to have the meter LEDs on an RPi different than the one that's running the audio.
 
