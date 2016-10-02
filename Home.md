@@ -46,18 +46,20 @@ The default first pin is WiringPi GPIO0 - BCM GPIO 17 - physical pin 11.
 A couple of different ways to connect the LEDs.  
 
 One LED per GPIO pin.
-[[https://github.com/RagnarJensen/jackPiledmeter/blob/master/jackPiledmeter_simple_bb_www.png|alt=One LED per GPIO pin.]]
+[[https://github.com/RagnarJensen/jackPiledmeter/blob/master/jackPiledmeter_simple_bb_www.png|alt=One LED per GPIO pin.]]  
 
+Schematic for the above.  
 [[https://github.com/RagnarJensen/jackPiledmeter/blob/master/jackPiledmeter_simple_schem.png|alt=Schematic for the above.]]
 
 One LED per GPIO pin, with transistor. For more power hungry LEDs.
-[[https://github.com/RagnarJensen/jackPiledmeter/blob/master/jackPiledmeter_bb_www.png|alt=One LED per GPIO pin with transistor.]]
+[[https://github.com/RagnarJensen/jackPiledmeter/blob/master/jackPiledmeter_bb_www.png|alt=One LED per GPIO pin with transistor.]]  
 
+Schematic for the above.  
 [[https://github.com/RagnarJensen/jackPiledmeter/blob/master/jackPiledmeter_schem.png|alt=Schematic for the above.]]
 
 16 LEDs using two shift registers.
-[[https://github.com/RagnarJensen/jackPiledmeter/blob/master/jackPiledmeter_shiftreg_bb_www.png|alt=16 LEDs using two shift registers]]
-
+[[https://github.com/RagnarJensen/jackPiledmeter/blob/master/jackPiledmeter_shiftreg_bb_www.png|alt=16 LEDs using two shift registers]]  
+Schematic for the above.  
 [[https://github.com/RagnarJensen/jackPiledmeter/blob/master/jackPiledmeter_shiftreg_schem.png|alt=Schematic for the above.]]
 
 -- Finis
